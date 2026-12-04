@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-04T13:59:26.904035+00:00",
-  "exchangeRate": 1317.0601,
+  "updated": "2026-12-04T21:55:43.006412+00:00",
+  "exchangeRate": 1316.35,
   "stocks": {
     "QQQM": {
-      "price": 276.83
+      "price": 269.52
     },
     "TQQQ": {
-      "price": 53.67
+      "price": 49.39
     },
     "IQQ": {
-      "price": 22.75
+      "price": 22.15
     },
     "SPYM": {
-      "price": 87.0
+      "price": 85.71
     },
     "JEPQ": {
-      "price": 54.89
+      "price": 53.73
     }
   }
 }
